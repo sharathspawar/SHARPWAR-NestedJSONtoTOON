@@ -125,7 +125,7 @@ Given the following `input.json`:
 }
 ```
 
-Running `python3 toonFlat.py input.json` will produce:
+Running `njft input.json` will produce:
 
 ```
 project: TOON Converter
