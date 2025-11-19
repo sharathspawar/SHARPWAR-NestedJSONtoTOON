@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/njft/__init__.py
+src/njft/cli.py
+src/njft/converter.py
+src/njft.egg-info/PKG-INFO
+src/njft.egg-info/SOURCES.txt
+src/njft.egg-info/dependency_links.txt
+src/njft.egg-info/entry_points.txt
+src/njft.egg-info/top_level.txt

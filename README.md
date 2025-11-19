@@ -33,8 +33,7 @@ By intelligently flattening the data structure and converting arrays of objects 
 You can install the package directly from GitHub using pip:
 
 ```bash
-# Replace YOUR_GITHUB_USERNAME with your actual GitHub username (e.g., sharathspawar).
-pip install git+https://github.com/YOUR_GITHUB_USERNAME/SHARPWAR-NestedJSONtoTOON.git
+pip install njft
 ```
 
 ## Usage
