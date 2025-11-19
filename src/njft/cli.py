@@ -1,7 +1,7 @@
 import argparse
 import sys
 import json
-from .converter import get_token_proxy_metrics
+from njft.converter import get_token_proxy_metrics
 
 def display_metrics(analysis_results):
     """Prints the conversion metrics to the console."""
