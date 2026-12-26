@@ -133,3 +133,11 @@ milestones{id,name,status}:
 1,'Design','Completed'
 2,'Implement','In Progress'
 ```
+
+## Buy me a chai
+
+NJFT is free, and everything in it stays free. If it saves you tokens and you want to say thanks, you can send a chai by UPI. Only if you want to.
+
+<img src="https://raw.githubusercontent.com/sharathspawar/SHARPWAR-NestedJSONtoTOON/main/docs/upi.png" width="180" alt="QR code for the UPI ID sharathspawar@oksbi">
+
+UPI ID: `sharathspawar@oksbi`
